@@ -1,0 +1,58 @@
+[
+{
+    "nome": "JavaScript",
+    "descrição": "Linguagem de programação de alto nível, popularmente usada no desenvolvimento web para criar páginas interativas.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+
+{
+    "nome": "Python",
+    "descrição": "Linguagem de propósito geral, conhecida por sua sintaxe simples e legível. Muito usada em ciência de dados, IA e desenvolvimento web.",
+    "ano": 1991,
+    "link": "https://docs.python.org/pt-br/3/"
+
+},
+
+{
+    "nome": "Java",
+    "descrição": "Linguagem de programação orientada a objetos, robusta e portável, amplamente utilizada em sistemas corporativos e aplicativos Android.",
+    "ano": 1995,
+    "link": "https://docs.oracle.com/en/java/"
+},
+
+{
+    "nome": "C#",
+    "descrição": "Linguagem moderna e orientada a objetos desenvolvida pela Microsoft, principalmente usada para criar aplicações para o ecossistema Windows e desenvolvimento de jogos com a Unity.",
+    "ano": 2000,
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+},
+
+{
+    "nome": "TypeScript",
+    "descrição": "Um superset do JavaScript que adiciona tipagem estática opcional à linguagem, melhorando a escalabilidade e a manutenção de grandes projetos.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/docs/"
+},
+
+{
+    "nome": "Ruby",
+    "descrição": "Linguagem de programação dinâmica e de código aberto com foco na simplicidade e produtividade. É a base do popular framework web Ruby on Rails.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/pt/documentation/"
+},
+
+{
+    "nome": "Solidity",
+    "descrição": "Uma linguagem de programação orientada a objetos para implementar contratos inteligentes em várias plataformas blockchain, notavelmente Ethereum.",
+    "ano": 2014,
+    "link":  "https://soliditylang.org/",
+    "tags": [
+      "linguagem de programação",
+      "blockchain",
+      "contratos inteligentes",
+      "Ethereum"
+    ]
+}
+
+]
